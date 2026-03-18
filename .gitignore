@@ -1,0 +1,16 @@
+# virtual environment
+virtualenv/
+
+# Python
+__pycache__/
+*.pyc
+
+# environment variables
+.env
+.env.*
+
+# K8s secrets
+k8s/secret.yaml
+
+# Docker
+*.tgz

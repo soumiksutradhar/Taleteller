@@ -1,0 +1,12 @@
+virtualenv
+venv
+__pycache__
+*.pyc
+.git
+.gitignore
+*.log
+.ollama
+*.bin
+*.gguf
+*.model
+node_modules

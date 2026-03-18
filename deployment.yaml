@@ -1,0 +1,19 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: story-generator
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: story-generator
+  template:
+    metadata:
+      labels:
+        app: story-generator
+    spec:
+      containers:
+      - name: story-generator
+        image: dopester03/story-gen-model:v1
+        ports:
+        - containerPort: 5000
